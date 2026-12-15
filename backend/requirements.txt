@@ -1,10 +1,10 @@
 fastapi==0.168.0
-uvicorn[standard]==0.34.3
+uvicorn[standard]==0.56.0
 google-genai==1.2.0
 python-dotenv==1.2.4
 sse-starlette==3.8.0
-pydantic==2.11.3
-tenacity==9.1.4
+pydantic==2.14.4
+tenacity==9.2.1
 motor==3.7.1
 starlette==1.10.0
 pymongo==4.20.3
